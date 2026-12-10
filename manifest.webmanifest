@@ -1,0 +1,9 @@
+{
+  "name": "BITEORA",
+  "short_name": "BITEORA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#171714",
+  "description": "BITEORA — A Taste Beyond Ordinary."
+}
