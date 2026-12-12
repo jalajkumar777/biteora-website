@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jlj-preview-v4';
+const CACHE_NAME = 'jlj-preview-v5';
 const APP_SHELL = [
   './',
   './index.html',
