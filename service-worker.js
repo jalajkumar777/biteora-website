@@ -1,11 +1,13 @@
-const CACHE_NAME = 'biteora-preview-v2';
+const CACHE_NAME = 'jlj-preview-v3';
 const APP_SHELL = [
   './',
   './index.html',
   './styles.css',
   './script.js',
   './privacy.html',
-  './manifest.webmanifest'
+  './manifest.webmanifest',
+  './jlj-logo.png',
+  './favicon.svg'
 ];
 
 self.addEventListener('install', (event) => {
