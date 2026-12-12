@@ -1,4 +1,4 @@
-// BITEORA website: connect the Submit Interest button to the Google Form.
+// JLJ website preview: application submissions remain disabled until the site and privacy process are reviewed by a responsible adult.
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 
@@ -19,19 +19,14 @@ if (year) year.textContent = new Date().getFullYear();
 
 const form = document.getElementById('applicationForm');
 const status = document.getElementById('formStatus');
-const applicationFormUrl = 'https://forms.gle/ingkSN5sXDZje7ZC6';
-
 if (form) {
-  // The website's old fields are only a preview and are not transmitted.
-  // Send applicants to the real Google Form instead.
   form.setAttribute('novalidate', 'novalidate');
   form.addEventListener('submit', (event) => {
     event.preventDefault();
     if (status) {
-      status.textContent = 'Opening the BITEORA application form. Please complete and submit the Google Form on the next page.';
+      status.textContent = 'This is a website preview. Applications are not being accepted yet. The form will be enabled after the privacy, data-handling and business details are reviewed.';
       status.classList.add('status-visible');
     }
-    window.location.href = applicationFormUrl;
   });
 }
 
