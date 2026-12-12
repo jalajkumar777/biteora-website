@@ -1,156 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#171714">
-  <meta name="description" content="JLJ is a pure vegetarian fast-food and cafe concept with an affordable, stylish experience.">
-  <title>JLJ | Vegetarian Restaurant</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="jlj-logo.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b09">
+<meta name="description" content="Welcome to JLJ — a premium pure-vegetarian food and cafe experience. Explore our menu, discover the brand and learn about franchise opportunities.">
+<title>JLJ | A Taste of Everyday Joy</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="jlj-logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="JLJ home">
-      <img src="jlj-logo.jpg" alt="JLJ" style="height:48px;width:auto;display:block;">
-    </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a href="#about">About</a><a href="#menu">Our Menu</a><a href="#franchise">Franchise</a>
-      <a href="#contact">Contact</a><a class="nav-cta" href="#apply">Apply Now</a>
-    </nav>
-  </header>
+<header class="topbar">
+ <a class="brand" href="#home" data-view="home" aria-label="JLJ home"><img src="jlj-logo.png" alt="JLJ gold monogram"><span>JLJ</span></a>
+ <nav class="desktop-nav" aria-label="Main navigation">
+  <button class="nav-link active" data-view="home">Home</button>
+  <button class="nav-link" data-view="menu">Explore Menu</button>
+  <button class="nav-link" data-view="franchise">Franchise</button>
+  <button class="nav-link" data-view="chat">JLJ Connect</button>
+ </nav>
+ <button class="account-pill" data-view="account"><span class="user-dot">J</span><span>My Account</span></button>
+</header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <img class="hero-brand-logo" src="jlj-logo.jpg" alt="JLJ premium gold monogram logo"><p class="eyebrow">PURE VEGETARIAN · FAST FOOD · CAFE</p>
-        <h1>A Refined Taste of <em>Everyday Joy.</em></h1>
-        <p class="hero-copy">A fresh take on everyday favourites. Discover a stylish, welcoming vegetarian food experience made for every kind of food lover.</p>
-        <div class="hero-actions">
-          <a class="button button-gold" href="#menu">Explore the Menu</a>
-          <a class="button button-outline" href="#franchise">Explore Franchise</a>
-        </div>
-        <p class="hero-note">Pure Vegetarian · Made for Everyone.</p>
-      </div>
-      <div class="hero-art" role="img" aria-label="Illustration of a burger, fries and drink">
-        <div class="art-glow"></div>
-        <div class="food-card">
-          <div class="food-emoji">🍔</div>
-          <div class="food-label">MADE FOR YOUR CRAVINGS</div>
-          <div class="food-sub">Fresh • Fun • Vegetarian</div>
-        </div>
-        <span class="floating f1">🍟</span><span class="floating f2">🥤</span><span class="floating f3">🍕</span>
-      </div>
-    </section>
+<main>
+<section class="view active" id="home">
+ <div class="hero">
+  <div class="hero-backdrop"></div>
+  <div class="hero-copy">
+   <p class="kicker"><span></span> PURE VEGETARIAN · FOOD · CAFE</p>
+   <h1>Everyday food.<br><em>Extraordinary feeling.</em></h1>
+   <p class="lead">Welcome to JLJ — a fresh, feel-good destination for vegetarian favourites, cafe moments and a little everyday joy.</p>
+   <div class="actions"><button class="gold-btn" data-view="menu">Explore the experience <span>↗</span></button><button class="line-btn" data-view="franchise">Discover JLJ Franchise</button></div>
+   <div class="hero-foot"><span class="gold-rule"></span><span>MADE FOR EVERYONE</span><span class="hero-city">A NEW FOOD STORY · PRAYAGRAJ</span></div>
+  </div>
+  <div class="hero-visual"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=85" alt="Fresh vegetarian burger served in a premium restaurant setting"><div class="image-stamp"><span>THE JLJ</span><strong>FOOD<br>STORY</strong><small>PURE VEG · GOOD MOOD</small></div></div>
+ </div>
+ <div class="welcome-strip"><div><span class="tiny-label">WELCOME TO JLJ</span><h2>A place for good taste<br><em>and good moments.</em></h2></div><p>From quick bites to relaxed cafe breaks, JLJ is being shaped around delicious vegetarian food, warm service and a welcoming experience.</p></div>
+ <div class="section-block">
+  <div class="section-top"><div><p class="kicker">A LITTLE SOMETHING FOR EVERY MOOD</p><h2>Explore the <em>JLJ experience</em></h2></div><button class="text-btn" data-view="menu">View menu <span>→</span></button></div>
+  <div class="feature-grid">
+   <button class="feature-card wide" data-view="menu"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85" alt="Vegetarian burger"><span class="card-shade"></span><span class="feature-caption"><small>THE CLASSICS</small><strong>Burgers & more</strong><i>Explore favourites ↗</i></span></button>
+   <button class="feature-card" data-view="menu"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=85" alt="Steamed dumplings"><span class="card-shade"></span><span class="feature-caption"><small>SNACK TIME</small><strong>Momos & bites</strong><i>Find your craving ↗</i></span></button>
+   <button class="feature-card" data-view="menu"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85" alt="Freshly baked pizza"><span class="card-shade"></span><span class="feature-caption"><small>MADE TO SHARE</small><strong>Pizza moments</strong><i>Discover more ↗</i></span></button>
+  </div>
+ </div>
+ <div class="dark-promo"><div><p class="kicker">GROW WITH JLJ</p><h2>Good food can build<br><em>great opportunities.</em></h2><p>Discover the JLJ franchise concept and learn how the brand plans to grow with the right partners.</p><button class="gold-btn" data-view="franchise">Explore franchise <span>↗</span></button></div><div class="promo-mark"><img src="jlj-logo.png" alt="JLJ emblem"></div></div>
+</section>
 
-    <section class="trust-strip">
-      <div><strong>100%</strong><span>Vegetarian concept</span></div>
-      <div><strong>Fresh</strong><span>Food-first approach</span></div>
-      <div><strong>For Everyone</strong><span>Affordable and stylish</span></div>
-    </section>
+<section class="view" id="menu">
+ <div class="page-hero"><p class="kicker">THE JLJ MENU CONCEPT</p><h1>Find your <em>favourite.</em></h1><p>Comforting vegetarian favourites, made for sharing and enjoying.</p></div>
+ <div class="menu-intro"><span class="tiny-label">A FIRST LOOK</span><p>This is an introductory menu preview. Final recipes, availability and prices will be confirmed before the first outlet opens.</p></div>
+ <div class="food-grid">
+  <article class="food-item"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Burger"><div><small>THE CLASSICS</small><h3>Burgers</h3><p>Comfort food with a JLJ twist.</p></div></article>
+  <article class="food-item"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85" alt="Pizza"><div><small>MADE TO SHARE</small><h3>Pizza</h3><p>Familiar favourites for every mood.</p></div></article>
+  <article class="food-item"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=85" alt="Momos and dumplings"><div><small>SNACK TIME</small><h3>Momos</h3><p>A much-loved snack-time classic.</p></div></article>
+  <article class="food-item"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=85" alt="Sandwich"><div><small>FRESH BITES</small><h3>Sandwiches</h3><p>Easy bites for any time of day.</p></div></article>
+  <article class="food-item"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=85" alt="French fries"><div><small>ON THE SIDE</small><h3>Fries & snacks</h3><p>Little treats for big cravings.</p></div></article>
+  <article class="food-item"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="Iced coffee"><div><small>CAFE MOMENTS</small><h3>Shakes & coffee</h3><p>Cool sips and relaxed breaks.</p></div></article>
+ </div>
+ <div class="notice">JLJ is currently a brand and website concept. Online ordering is not active yet.</div>
+</section>
 
-    <section class="section about" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">THE JLJ STORY</p>
-        <h2>More than a meal.<br><em>A little moment of joy.</em></h2>
-      </div>
-      <div class="about-copy">
-        <p>JLJ is a proposed pure-vegetarian fast-food and cafe brand built around familiar favourites, a welcoming atmosphere and an affordable, stylish experience.</p>
-        <p>Our goal is to develop a consistent food and service experience that can grow responsibly, one outlet at a time.</p>
-      </div>
-    </section>
+<section class="view" id="franchise">
+ <div class="page-hero"><p class="kicker">BUILD WITH JLJ</p><h1>Let's grow something <em>good.</em></h1><p>Discover the proposed JLJ partner journey.</p></div>
+ <div class="franchise-layout"><div class="franchise-copy"><span class="tiny-label">THE JLJ PARTNER IDEA</span><h2>A brand with a<br><em>clearer journey.</em></h2><p>JLJ is developing a pure-vegetarian fast-food and cafe concept. Interested people can learn about the idea and register interest when the official application process opens.</p><p>Every proposed location, investment plan and partnership would need careful review and written terms. An enquiry does not guarantee selection or a franchise.</p><button class="gold-btn" data-view="chat">Ask JLJ a question <span>↗</span></button></div><div class="journey"><div><b>01</b><span><strong>Discover</strong><small>Understand the JLJ concept.</small></span></div><div><b>02</b><span><strong>Share interest</strong><small>Tell the team what you have in mind when applications open.</small></span></div><div><b>03</b><span><strong>Review & discussion</strong><small>Location, costs and suitability are reviewed.</small></span></div><div><b>04</b><span><strong>Formal next steps</strong><small>Only after due diligence and written agreements.</small></span></div></div></div>
+ <div class="notice">Franchise applications are not being accepted through this preview. No Aadhaar, PAN or identity documents should be uploaded here.</div>
+</section>
 
-    <section class="section menu-section" id="menu">
-      <div class="section-heading centered">
-        <p class="eyebrow">MADE FOR EVERY CRAVING</p>
-        <h2>Find your <em>favourite.</em></h2>
-        <p class="muted">An introductory menu concept. Final items and prices will be confirmed after recipe and cost testing.</p>
-      </div>
-      <div class="menu-grid">
-        <article class="menu-card"><div class="menu-icon">🍔</div><h3>Burgers</h3><p>Comfort food with a JLJ twist.</p></article>
-        <article class="menu-card"><div class="menu-icon">🍕</div><h3>Pizza</h3><p>Shareable favourites for every mood.</p></article>
-        <article class="menu-card"><div class="menu-icon">🥟</div><h3>Momos</h3><p>A much-loved snack-time classic.</p></article>
-        <article class="menu-card"><div class="menu-icon">🥪</div><h3>Sandwiches</h3><p>Easy bites, made for any time.</p></article>
-        <article class="menu-card"><div class="menu-icon">🍟</div><h3>Fries & Snacks</h3><p>Perfect sides and quick cravings.</p></article>
-        <article class="menu-card"><div class="menu-icon">🥤</div><h3>Shakes & Coffee</h3><p>Cool sips and cafe favourites.</p></article>
-      </div>
-    </section>
+<section class="view" id="chat">
+ <div class="page-hero compact"><p class="kicker">JLJ CONNECT</p><h1>Let's talk <em>JLJ.</em></h1><p>A place for questions, ideas and updates from the JLJ team.</p></div>
+ <div class="chat-shell"><aside class="chat-side"><div class="team-avatar">JLJ</div><div><strong>JLJ Team</strong><small>Official brand updates</small></div><span class="preview-tag">PREVIEW</span></aside><div class="chat-main"><div class="chat-welcome"><img src="jlj-logo.png" alt="JLJ logo"><p class="tiny-label">WELCOME TO JLJ RESTAURANT</p><h2>How can we help <em>today?</em></h2><p>Thanks for visiting JLJ. You can explore the brand, menu concept and franchise information here.</p><div class="message-bubble">Welcome to JLJ! Thank you for being part of our journey. Send us a question and we’ll help you find the right section.<small>JLJ TEAM · PREVIEW MESSAGE</small></div></div><form id="chatForm" class="chat-compose"><input id="chatInput" type="text" maxlength="300" placeholder="Write a message..." aria-label="Write a message"><button class="gold-btn" type="submit">Send ↗</button></form><p class="chat-disclaimer" id="chatStatus">Preview only — messages are not delivered or stored. Real private chat will be enabled after secure account and messaging services are set up.</p></div></div>
+</section>
 
-    <section class="franchise-band" id="franchise">
-      <div>
-        <p class="eyebrow">GROW WITH JLJ</p>
-        <h2>Build a food business<br>with a brand beside you.</h2>
-        <p>Interested in bringing JLJ to your city? Anyone interested can submit an application. Every application is reviewed; applying does not guarantee selection or a franchise.</p>
-      </div>
-      <a class="button button-gold" href="#apply">Apply for Franchise <span>↗</span></a>
-    </section>
+<section class="view" id="account">
+ <div class="page-hero compact"><p class="kicker">YOUR JLJ SPACE</p><h1>Welcome to <em>your account.</em></h1><p>Your personal JLJ space is being prepared.</p></div>
+ <div class="account-panel"><div class="account-emblem"><img src="jlj-logo.png" alt="JLJ"></div><div><span class="tiny-label">JLJ MEMBER EXPERIENCE</span><h2>Your space.<br><em>Your JLJ journey.</em></h2><p>Create a profile to keep your preferences, messages and updates together — account services are not live yet.</p><button class="gold-btn" id="accountInfo">Account opening soon</button><p class="account-note" id="accountStatus">No account details or passwords are collected on this preview website.</p></div></div>
+ <div class="account-benefits"><div><b>01</b><strong>Your profile</strong><small>A personal space for your JLJ updates.</small></div><div><b>02</b><strong>JLJ messages</strong><small>Chat with the team when secure chat launches.</small></div><div><b>03</b><strong>Photos & updates</strong><small>Share media after upload and privacy controls are ready.</small></div></div>
+</section>
+</main>
 
-    <section class="section process">
-      <div class="section-heading centered">
-        <p class="eyebrow">THE JOURNEY</p><h2>Simple steps. <em>Clear process.</em></h2>
-      </div>
-      <div class="steps">
-        <div class="step"><b>01</b><h3>Apply online</h3><p>Share your basic details and proposed location.</p></div>
-        <div class="step"><b>02</b><h3>Application review</h3><p>The team reviews the application and suitability.</p></div>
-        <div class="step"><b>03</b><h3>Discussion</h3><p>Shortlisted applicants discuss location, costs and expectations.</p></div>
-        <div class="step"><b>04</b><h3>Onboarding</h3><p>Any next step happens only after formal checks and written agreements.</p></div>
-      </div>
-    </section>
-
-    <section class="section application" id="apply">
-      <div class="application-intro">
-        <p class="eyebrow">YOUR FIRST STEP</p>
-        <h2>Interested in<br><em>JLJ?</em></h2>
-        <p>Tell us a little about yourself. There is no experience requirement to submit an application. The team will review each application.</p>
-        <div class="privacy-note"><span>🔒</span><p><strong>Your privacy matters.</strong><br>Do not submit Aadhaar, PAN, bank details or identity-document scans in this form.</p></div>
-      </div>
-      <form class="application-form" id="applicationForm">
-        <div class="form-title"><h3>Franchise interest form</h3><span>* Required fields</span></div>
-        <label>Full name *<input name="name" autocomplete="name" required maxlength="80" placeholder="Enter your full name"></label>
-        <div class="form-row">
-          <label>Mobile number *<input name="phone" inputmode="tel" required pattern="[0-9+\-\s]{10,16}" placeholder="Your contact number"></label>
-          <label>Email address<input name="email" type="email" maxlength="120" placeholder="you@example.com"></label>
-        </div>
-        <div class="form-row">
-          <label>City *<input name="city" required maxlength="80" placeholder="Your city"></label>
-          <label>State *<input name="state" required maxlength="80" placeholder="Your state"></label>
-        </div>
-        <label>Proposed outlet location *<textarea name="location" rows="3" required maxlength="500" placeholder="Area, landmark and a brief location description"></textarea></label>
-        <label>Approximate investment capacity
-          <select name="investment">
-            <option value="">Select an approximate range</option>
-            <option>Not decided yet</option><option>Below ₹5 lakh</option><option>₹5–10 lakh</option>
-            <option>₹10–20 lakh</option><option>₹20 lakh or above</option>
-          </select>
-        </label>
-        <label>Do you have business experience?
-          <select name="experience"><option value="">Select an option</option><option>Yes</option><option>No</option></select>
-        </label>
-        <label>Why are you interested in JLJ?
-          <textarea name="message" rows="3" maxlength="1000" placeholder="Tell us briefly (optional)"></textarea>
-        </label>
-        <label class="consent"><input type="checkbox" required> <span>I confirm these details are accurate and agree that JLJ may contact me about this enquiry.</span></label>
-        <button class="button button-gold submit-button" type="submit">Submit Interest</button>
-        <p class="form-status" id="formStatus" role="status">Demo form: submissions are not stored or sent yet. Connect an approved form service before accepting real applications.</p>
-      </form>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <p class="eyebrow">LET'S CONNECT</p><h2>Have a question?</h2>
-      <p>For now, JLJ is preparing its brand and franchise process. Official contact details will be added before public launch.</p>
-      <a href="#apply" class="text-link">Send an enquiry <span>→</span></a>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <a class="brand" href="#home" aria-label="JLJ home"><img src="jlj-logo.jpg" alt="JLJ" style="height:44px;width:auto;display:block;"></a>
-    <p>Pure Vegetarian Restaurant.</p>
-    <div class="footer-links"><a href="#about">About</a><a href="#franchise">Franchise</a><a href="privacy.html">Privacy Policy</a></div>
-    <small>© <span id="year"></span> JLJ. Brand concept and website preview.</small>
-    <small class="disclaimer">Franchise availability, costs, terms and outlet launch are subject to validation, approvals and written agreements. No franchise offer is being made through this preview.</small>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<footer class="footer"><div class="footer-brand"><img src="jlj-logo.png" alt="JLJ"><span>JLJ</span></div><p>Pure vegetarian food. A little everyday joy.</p><div class="footer-links"><button data-view="home">Home</button><button data-view="menu">Menu</button><button data-view="franchise">Franchise</button><button data-view="chat">Connect</button><a href="privacy.html">Privacy</a></div><small>© <span id="year"></span> JLJ · Website concept preview.</small><small class="legal">JLJ is a proposed brand concept. Menu, outlets, franchise terms, ordering, accounts and messaging are subject to launch and formal review.</small></footer>
+<nav class="mobile-dock" aria-label="Quick navigation"><button class="active" data-view="home"><span>⌂</span>Home</button><button data-view="menu"><span>▦</span>Menu</button><button data-view="franchise"><span>✧</span>Franchise</button><button data-view="chat"><span>♡</span>Connect</button><button data-view="account"><span>◯</span>Account</button></nav>
+<script src="script.js"></script>
+</body></html>
