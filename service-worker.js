@@ -1,8 +1,11 @@
-const CACHE_NAME = 'jlj-preview-v6';
+const CACHE_NAME = 'jlj-preview-v7';
 const APP_SHELL = [
   './',
   './index.html',
+  './premium.html',
   './styles.css',
+  './premium-course.css',
+  './premium-course.js',
   './script.js',
   './privacy.html',
   './manifest.webmanifest',
