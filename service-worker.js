@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jlj-preview-v3';
+const CACHE_NAME = 'jlj-preview-v4';
 const APP_SHELL = [
   './',
   './index.html',
@@ -6,7 +6,7 @@ const APP_SHELL = [
   './script.js',
   './privacy.html',
   './manifest.webmanifest',
-  './jlj-logo.png',
+  './jlj-logo.jpg',
   './favicon.svg'
 ];
 
