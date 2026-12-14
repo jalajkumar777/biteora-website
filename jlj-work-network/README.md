@@ -11,7 +11,7 @@ This folder is separate from the restaurant website. Development is being kept o
 - Adult-only intended-use messaging and privacy/safety reminders
 
 ## Current state
-This is a static prototype, not a live employment marketplace. Demo interests and drafts stay in the current browser only. No employer is notified, no real application is sent, and no job is publicly posted. There is no authentication, shared database, cross-device sync, verified admin role, real chat, file upload, live location, payment checkout, payment webhook, refund process, or real support/dispute workflow. No money is charged.
+This is a static prototype, not a live employment marketplace. Demo interests and drafts stay in the current browser only. No employer is notified, no real application is sent, and no job is publicly posted. There is no connected authentication or shared database, cross-device sync, verified admin role, real chat, file upload, live location, payment checkout, payment webhook, refund process, or real support/dispute workflow. The SQL draft now includes a booking/Deal schema and narrowly scoped database functions for employer acceptance, worker start, worker completion notice and employer completion confirmation; these are not active until a reviewed database is connected and tested. No money is charged.
 
 The employer fee model is intentionally not finalized or enabled. Workers must not be charged to browse or apply in the prototype.
 
