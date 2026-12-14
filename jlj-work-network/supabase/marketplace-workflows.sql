@@ -93,3 +93,15 @@ CREATE TABLE IF NOT EXISTS jlj_notification_preferences (
   quiet_end TEXT NOT NULL DEFAULT '07:00',
   updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+
+-- Device push subscriptions; each endpoint/token is stored as a JSON object.
+CREATE TABLE IF NOT EXISTS jlj_push_subscriptions (
+  id BIGSERIAL PRIMARY KEY,
+  user_id BIGINT NOT NULL,
+  identity TEXT NOT NULL UNIQUE,
+  subscription JSONB NOT NULL,
+  platform TEXT NOT NULL DEFAULT 'web',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS jlj_push_subscriptions_user_idx ON jlj_push_subscriptions(user_id);
