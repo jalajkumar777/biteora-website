@@ -83,15 +83,8 @@ create policy "applications_insert_self_to_open_job" on public.applications
     and exists (select 1 from public.profiles p where p.id = auth.uid() and p.adult_eligible = true)
     and exists (select 1 from public.jobs j where j.id = job_id and j.status = 'open' and j.employer_id <> auth.uid())
   );
-drop policy if exists "applications_update_worker_or_employer" on public.applications;
-create policy "applications_update_worker_or_employer" on public.applications
-  for update to authenticated using (
-    worker_id = auth.uid()
-    or exists (select 1 from public.jobs j where j.id = job_id and j.employer_id = auth.uid())
-  ) with check (
-    worker_id = auth.uid()
-    or exists (select 1 from public.jobs j where j.id = job_id and j.employer_id = auth.uid())
-  );
+-- Application status changes are intentionally disabled in this first schema.
+-- Add a narrowly scoped server-side transition function after workflow review.
 
 -- Do not expose service-role keys in browser code. Add server-side validation,
 -- abuse controls, audit logging and adult/guardian legal review before launch.
