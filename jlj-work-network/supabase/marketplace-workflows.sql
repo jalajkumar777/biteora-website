@@ -105,3 +105,10 @@ CREATE TABLE IF NOT EXISTS jlj_push_subscriptions (
   updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS jlj_push_subscriptions_user_idx ON jlj_push_subscriptions(user_id);
+
+-- Approximate location pins; the app rounds browser coordinates before saving.
+ALTER TABLE jlj_jobs ADD COLUMN IF NOT EXISTS location_lat DOUBLE PRECISION;
+ALTER TABLE jlj_jobs ADD COLUMN IF NOT EXISTS location_lng DOUBLE PRECISION;
+ALTER TABLE jlj_worker_profiles ADD COLUMN IF NOT EXISTS location_lat DOUBLE PRECISION;
+ALTER TABLE jlj_worker_profiles ADD COLUMN IF NOT EXISTS location_lng DOUBLE PRECISION;
+CREATE INDEX IF NOT EXISTS jlj_jobs_location_idx ON jlj_jobs(location_lat, location_lng) WHERE location_lat IS NOT NULL AND location_lng IS NOT NULL;
