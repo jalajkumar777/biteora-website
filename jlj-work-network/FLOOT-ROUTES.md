@@ -43,3 +43,8 @@ These routes belong to the Floot React app. The static GitHub prototype under `j
 | `/_api/reviews` | GET/POST | Submit a review for a completed booking; public view shows moderated reviews only |
 
 The Floot UI also has a separate Wallet page. It shows agreed work values for completed/active Deals, not a bank balance. Actual collection, refunds and worker payouts remain inactive until adult/guardian-led business verification and payment-provider approval.
+
+| `/_api/jobs` | GET/POST | Read approved listings with optional radius filtering and create posts with approximate location pins |
+| `/_api/worker-profile` | GET/POST | Store worker's preferred area, skills, radius, availability and rounded approximate coordinates |
+
+Location permissions are requested only after the user presses a location button. Coordinates are rounded to two decimal places before storage; public job pages show only approximate map pins, not a private home address.
