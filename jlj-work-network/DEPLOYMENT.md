@@ -11,7 +11,7 @@
 ## Supabase schema (not connected)
 - Create a Supabase project only after reviewing its current free-tier limits and inactivity/pause rules.
 - Open SQL Editor and review `supabase/schema.sql` before running it.
-- The schema enables row-level security and deliberately keeps profiles private.
+- The schema enables row-level security and deliberately keeps profiles private. Profile updates are disabled in this initial version to prevent self-editing the adult-eligibility flag.
 - The schema is an initial draft; it has no production auth UI, email verification, moderation, chat, storage buckets, or audited application-status workflow.
 - Never put the Supabase service-role key in browser code. Only a publishable/anon key may be used client-side, with RLS verified first.
 - Do not store Aadhaar/PAN images, bank credentials, OTPs, or precise residential addresses.
