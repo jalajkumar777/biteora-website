@@ -1,0 +1,42 @@
+name: Validate JLJ prototype
+
+on:
+  push:
+    branches:
+      - jlj-marketplace-progress
+    paths:
+      - "jlj-work-network/**"
+      - ".github/workflows/validate-jlj.yml"
+  pull_request:
+    paths:
+      - "jlj-work-network/**"
+      - ".github/workflows/validate-jlj.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: node --check jlj-work-network/app.js && node --check jlj-work-network/sw.js
+      - name: Check required prototype files
+        run: |
+          test -s jlj-work-network/index.html
+          test -s jlj-work-network/styles.css
+          test -s jlj-work-network/manifest.webmanifest
+          test -s jlj-work-network/offline.html
+          test -s jlj-work-network/privacy.html
+          test -s jlj-work-network/supabase/schema.sql
+      - name: Check database tables use row-level security
+        run: |
+          grep -q 'alter table public.profiles enable row level security' jlj-work-network/supabase/schema.sql
+          grep -q 'alter table public.jobs enable row level security' jlj-work-network/supabase/schema.sql
+          grep -q 'alter table public.applications enable row level security' jlj-work-network/supabase/schema.sql
