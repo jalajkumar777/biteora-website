@@ -39,3 +39,7 @@ These routes belong to the Floot React app. The static GitHub prototype under `j
 - Notifications are stored per user and delivered to that user's private realtime channel. Optional device alerts use Floot's push service and the subscription is stored server-side as JSON.
 - Push is opt-in. Chat push is intentionally withheld until a per-thread last-read suppression check is implemented; in-app chat remains realtime.
 - The push service has been provisioned, but actual delivery still requires a verified adult account, browser/device permission and a published HTTPS origin.
+
+| `/_api/reviews` | GET/POST | Submit a review for a completed booking; public view shows moderated reviews only |
+
+The Floot UI also has a separate Wallet page. It shows agreed work values for completed/active Deals, not a bank balance. Actual collection, refunds and worker payouts remain inactive until adult/guardian-led business verification and payment-provider approval.
