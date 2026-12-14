@@ -27,3 +27,15 @@ These routes belong to the Floot React app. The static GitHub prototype under `j
 - Support tickets are private to their creator in the user-facing endpoint.
 - No OTP, masked calling, live GPS, file attachments, push delivery, payment collection, escrow, or worker payout is implemented by these routes yet.
 - Booking and chat records do not transfer money. Payment provider integration and legal review remain separate launch gates.
+
+| `/_api/worker-profile` | GET/POST | Read/update skills, preferred area, search radius and availability |
+| `/_api/notifications` | GET/POST | List the signed-in user's notifications and mark them read |
+| `/_api/push-subscription` | POST | Save/delete the signed-in user's web/native push subscription |
+| `/_api/_realtime/token` | POST | Grant only the signed-in user's own channel and their active booking rooms |
+
+## Realtime and push
+
+- Booking chat messages are persisted in Postgres, then published to the booking-specific realtime room. The realtime token grants only rooms belonging to the signed-in user; there is no global room wildcard.
+- Notifications are stored per user and delivered to that user's private realtime channel. Optional device alerts use Floot's push service and the subscription is stored server-side as JSON.
+- Push is opt-in. Chat push is intentionally withheld until a per-thread last-read suppression check is implemented; in-app chat remains realtime.
+- The push service has been provisioned, but actual delivery still requires a verified adult account, browser/device permission and a published HTTPS origin.
