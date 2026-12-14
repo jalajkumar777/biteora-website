@@ -3,7 +3,7 @@
 This folder is separate from the restaurant website. Development is being kept on the `jlj-marketplace-progress` branch so the existing default branch is not changed.
 
 ## Included
-- Responsive mobile-first homepage and PWA shell
+- Responsive mobile-first homepage and PWA shell with an offline fallback page and versioned cache cleanup
 - Sample local/remote job cards with search and filters
 - Job draft form stored in this browser only
 - Worker, employer and admin-preview tabs
@@ -15,7 +15,7 @@ This is a static prototype, not a live employment marketplace. Demo interests an
 
 The employer fee model is intentionally not finalized or enabled. Workers must not be charged to browse or apply in the prototype.
 
-## Next engineering stages
+The initial SQL deliberately disables profile updates so a user cannot change the `adult_eligible` flag through a normal profile update. A real adult-eligibility process still needs a reviewed, privacy-preserving server-side implementation; this boolean is not proof of age.\n\n## Next engineering stages
 1. Test the mobile prototype and validate all user-facing interactions.
 2. Choose and connect an eligible hosting provider; do not assume GitHub Pages is suitable for a commercial marketplace.
 3. Add a managed backend with server-side authorization, database policies, rate limits and audit logs.
