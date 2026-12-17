@@ -1,41 +1,33 @@
 # JLJ integration checkpoint
 
-Updated: 2026-12-15
+Updated: 2026-12-17
 
-## Two project parts — do not confuse them
+## Project separation
 
-- Floot project: `JLJ Local Work Network` (project ID `ab047e3b-6b60-4dbf-9aae-a1e2a405b094`). This is the React app with server endpoints, database schema, account sessions, bookings, realtime chat, saved jobs, support, admin moderation and fee-test records.
-- This GitHub branch (`jlj-marketplace-progress`, folder `jlj-work-network/`) is a separate static PWA/demo. It uses browser-local demo records only. It is not automatically synced with Floot and must not be described as the production backend.
+- Floot project: JLJ Local Work Network, project ID ab047e3b-6b60-4dbf-9aae-a1e2a405b094. This is the React app with backend endpoints, Postgres database, account sessions, bookings, realtime chat, push subscriptions, admin moderation and fee simulation.
+- This GitHub branch (jlj-marketplace-progress, folder jlj-work-network/) is a separate static browser demo/PWA. It uses local browser demo records and is NOT automatically synced with the Floot backend.
+- This folder is not the production backend. Do not deploy it and describe it as the live JLJ marketplace.
 
-## Current Floot feature map
+## Latest Floot work recorded
 
-- Home / discovery: Find Work, Post Work, job search, work type filters, approximate location and 2/5/10/20/50 km radius.
-- Accounts: sign-in/session, worker profile, availability, applications and employer candidate list.
-- Bookings: application acceptance creates Deal ID; worker start/finish; employer completion confirmation; cancellation; dispute status.
-- Chat: booking-participant-only realtime text messages and private photo/document upload endpoint (10 MB allowlist). Private attachment retrieval is implemented; live device testing is still required.
-- Alerts: in-app notifications, realtime notifications and optional push subscription. Browser ringtone/voice calling are not implemented.
-- Saved jobs: server-side saved list and dashboard display.
-- Job controls: owner-only edit (currently title/area/pay fields), pause and reopen.
-- Reviews/support: completed-job ratings, moderation queue, complaint/appeal/callback ticket categories and admin ticket status controls.
-- Admin: overview, pending jobs, account eligibility queue, support, review moderation and fee simulation ledger.
-- Wallet: deal-value records and fee invoice history. All fee records are explicitly simulation-only.
+- Booking arrival confirmation: employer can generate a one-time 6-digit code; code is stored as a SHA-256 hash, expires after 24 hours, allows up to five attempts, and only the assigned worker can verify it. Worker cannot start work before arrival verification.
+- Approved job alerts: admin approval now sends in-app/realtime and push notifications to adult-eligible workers marked Available, matching remote work or the configured approximate radius/area.
+- Push subscriptions are stored server-side; the existing notification helper sends push for non-chat events. Chat push remains intentionally deferred; realtime chat is active while the app is open.
+- Booking chat supports participant-only text and private attachments (JPG, PNG, WEBP, GIF, PDF, TXT, DOCX, XLSX; max 10 MB). Private retrieval uses signed URLs.
+- Worker profile photo upload, worker availability, job edit/pause/reopen, saved jobs, support tickets, reviews and admin moderation are implemented in the Floot project.
+- PWA manifest metadata has been added to the Floot app. The platform does not permit custom service-worker files in this project, so full offline transaction support is not claimed.
+- Payment remains separate and inactive. Prototype fee records are not real payments.
 
-## Important unfinished work
+## Verification boundary
 
-1. Add end-to-end tests for account flows, job posting, application acceptance, worker Busy/Available transitions, saved jobs, private attachments, dispute tickets, admin moderation and notifications.
-2. Expand job editing to every editable field and improve the dashboard/mobile navigation.
-3. Add profile image upload with safe file validation and privacy controls.
-4. Implement notification preferences, optional ringtone and quiet hours; do not autoplay sound without user opt-in.
-5. Add real language dictionaries and translate all screens, validation messages, emails and notifications (language selector alone is not full translation).
-6. Implement real support calling only through a consent-based provider after adult/operator review. A callback ticket is not a phone call.
-7. Review database migrations, indexes, row ownership, rate limits, logs, backups, retention and security.
-8. Payment gateway/UPI/QR, signed webhooks, reconciliation, refunds and real receipts are not connected. Keep payment test mode isolated; never treat simulated success as payment.
+- The Floot project has not been published; only its preview is available.
+- Earlier automated checks passed, but the latest arrival OTP, job-alert and PWA changes still need a final full typecheck and authenticated end-to-end test.
+- A complete source export from Floot into this GitHub branch is not yet available. This note is a status record, not a code backup or automatic deployment integration.
+- Do not claim this repository is connected to the Floot backend or deployable production source.
 
-## Launch boundary
+## Safety and launch boundary
 
-- This is not published or a live hiring service yet.
-- The service must be restricted to eligible adults (18+) after lawful review; do not onboard minors to work.
-- Any real business, payment provider, identity review or public hiring launch requires an eligible adult/guardian operator and qualified professional review.
-- Do not collect Aadhaar/PAN images, bank passwords, OTPs or unnecessary sensitive data.
-- Never promise jobs or earnings. Never charge workers to browse or apply.
-- Do not use the static PWA's local demo data as real applications or employer notifications.
+- JLJ work onboarding is restricted to eligible adults (18+) after a lawful adult eligibility review. Do not onboard minors to work.
+- No Aadhaar/PAN images, bank passwords, sign-in OTPs or unnecessary sensitive data should be collected.
+- Workers must never pay to browse or apply. No guaranteed jobs or earnings.
+- Real public hiring, identity review, payments, support operations and legal terms require an eligible adult/guardian operator and qualified professional review.
