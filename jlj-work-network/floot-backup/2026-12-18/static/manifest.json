@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "JLJ Local Work Network",
+  "short_name": "JLJ",
+  "description": "Find and post local or online work with JLJ.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f2",
+  "theme_color": "#176b48",
+  "icons": [
+    { "src": "/_cdn/static/00e9b52c-4550-4f68-a4e7-d05c98971e56-jlj-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
