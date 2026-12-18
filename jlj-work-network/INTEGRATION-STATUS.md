@@ -31,3 +31,13 @@ Updated: 2026-12-17
 - No Aadhaar/PAN images, bank passwords, sign-in OTPs or unnecessary sensitive data should be collected.
 - Workers must never pay to browse or apply. No guaranteed jobs or earnings.
 - Real public hiring, identity review, payments, support operations and legal terms require an eligible adult/guardian operator and qualified professional review.
+
+
+## 2026-12-18 continuation
+- Fixed arrival-code validation to accept exactly six numeric digits; booking endpoint and related dashboard paths typecheck clean.
+- Automated test run: 2 spec files passed, 0 failed. Two hook specs remain excluded by the default runner; no authenticated two-adult-account end-to-end run was possible.
+- Browser preview check: manifest returned HTTP 200, icon returned HTTP 200, display mode is standalone. No service-worker registration was active in the test browser at the time checked, so offline caching and install behavior are not certified.
+- Chat and private attachment endpoints were reviewed for booking-participant authorization and file ownership checks; real two-account chat/file exchange remains unverified.
+- Background push resource is connected. Users must sign in, enable device alerts, and grant browser/OS notification permission. Chat messages currently use realtime while JLJ is open; chat push is deliberately deferred.
+- Actual Floot source snapshots committed under `jlj-work-network/floot-backup/2026-12-18/` for booking, job alerts, chat, upload, push, dashboard and PWA files. Floot and GitHub remain separate; this is a manual source backup, not automatic sync.
+- App remains unpublished on the Free plan. Do not treat the preview as a public production launch. Full offline support is not implemented.
